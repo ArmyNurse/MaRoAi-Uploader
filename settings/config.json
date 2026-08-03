@@ -1,0 +1,28 @@
+{
+    "imagekit": {
+        "public_key": "public_eMuf1+H+AlacnVJelkQ/IX98QAY=",
+        "private_key": "private_xduLzeOPptHgi51IDDb6Jz4/bhc=",
+        "url_endpoint": "https://ik.imagekit.io/jhe8ch59y",
+        "folder": "",
+        "is_private": false,
+        "use_signed_urls": false
+    },
+    "upload": {
+        "threads": 3,
+        "timeout": 30,
+        "retry_attempts": 3,
+        "retry_delay": 2,
+        "max_file_size_mb": 500
+    },
+    "appearance": {
+        "theme": "dark",
+        "language": "en"
+    },
+    "window": {
+        "x": 39,
+        "y": -41,
+        "width": 1200,
+        "height": 800,
+        "maximized": false
+    }
+}

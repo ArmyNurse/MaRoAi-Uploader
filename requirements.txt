@@ -1,0 +1,8 @@
+PIL
+PyQt6
+api
+core
+imagekitio
+openpyxl
+requests
+ui
